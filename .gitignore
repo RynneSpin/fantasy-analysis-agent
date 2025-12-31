@@ -1,0 +1,53 @@
+# Environment Variables (contains ESPN cookies/API keys)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Output files (optional - comment out if you want to commit examples)
+season_recap.txt
+season_recap_detailed.txt
+season_recap_updated.txt
+week_*_recap.txt
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
